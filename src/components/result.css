@@ -1,0 +1,26 @@
+.retry-btn {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    color: red;
+    text-decoration: underline;
+}
+
+.result ul {
+    list-style: none;
+    padding: 0px;
+}
+
+.result li {
+    margin-bottom: 10px;
+    text-align: start;
+}
+
+.result li[data-correct ="true"] {
+    color: green;
+}
+
+.result li[data-correct ="false"] {
+    color: red;
+}
